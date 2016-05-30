@@ -17,7 +17,7 @@
 |enable     | done |
 |fwd        | done |
 |ignore     | done |
-|info       | #15 #14 #13 #12 |
+|info       | [#15](../issues/15) [#14](../issues/14) [#13](../issues/13) [#12](../issues/12) |
 |list       | done |
 |next       | done |
 |print      | done |
@@ -32,10 +32,10 @@
 |dismbr     | done |
 |enambr     | done |
 |ignmbr     | done |
-|instance   | missing #17 |
-|mbr        | missing #2 and #9 |
-|mdiff      | #5   |
-|mdiffi     | #6   |
+|instance   | missing [#17](../issues/17) |
+|mbr        | missing [#2](../issues/2) and [#9](../issues/9) |
+|mdiff      | [#5](../issues/5)   |
+|mdiffi     | [#6](../issues/6)   |
 |mcontinue  | done |
 |minterrupt | done |
 
