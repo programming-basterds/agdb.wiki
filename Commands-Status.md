@@ -35,8 +35,10 @@
 |ignmbr     | &#10003; |
 |instance   | missing [#17](../issues/17) |
 |mbr        | missing [#9](../issues/9) |
-|mdiff      | &#10003;   |
-|mdiffi     | [#6](../issues/6)   |
+|mdiffn     | &#10003;   |
+|mdiffni    | &#10003;   |
+|mdiffs     | &#10003;   |
+|mdiffsi    | &#10003;   |
 |mcontinue  | &#10003; |
 |minterrupt | &#10003; |
 
