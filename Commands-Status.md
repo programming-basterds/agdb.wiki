@@ -34,7 +34,7 @@
 |enambr     | done |
 |ignmbr     | done |
 |instance   | missing [#17](../issues/17) |
-|mbr        | missing [#2](../issues/2) and [#9](../issues/9) |
+|mbr        | missing [#9](../issues/9) |
 |mdiff      | [#5](../issues/5)   |
 |mdiffi     | [#6](../issues/6)   |
 |mcontinue  | done |
