@@ -23,7 +23,7 @@
 |print      | &#10003; |
 |raise      | &#10003; |
 |rraise     | &#10003; |
-|set        | [#20](../issues/20) |
+|set        | &#10003; |
 |step       | &#10003; |
 
 ## Multiple instance commands
