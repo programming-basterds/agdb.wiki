@@ -1,1 +1,1 @@
-[Commands Status](../Commands-Status)
+[Commands Status](Commands-Status)
