@@ -33,7 +33,7 @@
 |dismbr     | &#10003; |
 |enambr     | &#10003; |
 |ignmbr     | &#10003; |
-|instance   | missing [#17](../issues/17) |
+|instance   | &#10003; |
 |mbr        | missing [#9](../issues/9) |
 |mdiffn     | &#10003;   |
 |mdiffni    | &#10003;   |
